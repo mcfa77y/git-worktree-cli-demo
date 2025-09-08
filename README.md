@@ -23,7 +23,45 @@ Git worktrees provide several advantages over the traditional approach of stashi
 - Remove existing worktrees
 - Fetch updates from remote repositories
 
-## Prerequisites
+
+
+
+
+## Installation
+
+### Quick Installation (Recommended)
+
+We provide installation scripts for all major platforms in the `installation-scripts` folder:
+
+```bash
+# Clone the repository
+git clone https://github.com/mcfa77y/git-worktree-cli-demo
+cd git-worktree-cli-demo
+```
+
+Then run the appropriate script for your platform:
+
+#### macOS
+
+```bash
+chmod +x installation-scripts/install_macos.sh
+./installation-scripts/install_macos.sh
+```
+
+#### Linux (Ubuntu/Debian)
+
+```bash
+chmod +x installation-scripts/install_linux.sh
+./installation-scripts/install_linux.sh
+```
+
+#### Windows
+
+```powershell
+PowerShell -ExecutionPolicy Bypass -File .\installation-scripts\install_windows.ps1
+```
+
+## Prerequisites (Manual Installation)
 
 ### Installing pyenv
 
@@ -126,41 +164,6 @@ Invoke-WebRequest -Uri "https://github.com/astral-sh/uv/releases/latest/download
 #### macOS, Linux (Ubuntu), and Windows
 
 Windsurf can be installed on all platforms using the [Windsurf](https://windsurf.com/) website. 
-
-
-## Installation
-
-### Quick Installation (Recommended)
-
-We provide installation scripts for all major platforms in the `installation-scripts` folder:
-
-```bash
-# Clone the repository
-git clone https://github.com/mcfa77y/git-worktree-cli-demo
-cd git-worktree-cli-demo
-```
-
-Then run the appropriate script for your platform:
-
-#### macOS
-
-```bash
-chmod +x installation-scripts/install_macos.sh
-./installation-scripts/install_macos.sh
-```
-
-#### Linux (Ubuntu/Debian)
-
-```bash
-chmod +x installation-scripts/install_linux.sh
-./installation-scripts/install_linux.sh
-```
-
-#### Windows
-
-```powershell
-PowerShell -ExecutionPolicy Bypass -File .\installation-scripts\install_windows.ps1
-```
 
 ### Manual Installation
 
