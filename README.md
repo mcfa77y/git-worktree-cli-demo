@@ -23,10 +23,6 @@ Git worktrees provide several advantages over the traditional approach of stashi
 - Remove existing worktrees
 - Fetch updates from remote repositories
 
-
-
-
-
 ## Installation
 
 ### Quick Installation (Recommended)
@@ -284,9 +280,11 @@ This project was created with the help of AI assistance. The initial prompt that
 >   - Use fuzzy search for adding a single worktree
 >   - Let's also display the age of the worktree in days.
 >
-> We'll be using uv as our package manager and pyenv as our Python version manager. 
-> We'll use InquirerPy for the interface and pygit2 for Git operations.
-> Our git repo path will be declared in the .env file. 
+> - Project structure:
+>   - We'll be using uv as our package manager and pyenv as our Python version manager. 
+>   - We'll use InquirerPy for the interface and pygit2 for Git operations.
+>   - Our git repo path will be declared in the .env file. 
+> - Let's go step by step and refine this prompt as we go.
 > Please ask me any questions you have to help refine this prompt.
 
 The resulting architecture follows a modular design pattern as described in the Architecture section below.
