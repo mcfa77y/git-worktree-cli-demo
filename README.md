@@ -269,6 +269,28 @@ The application will look for repository paths in the following order:
 - InquirerPy 0.3.4+
 - colorlog 6.9.0+
 
+## Project Origin
+
+This project was created with the help of AI assistance. The initial prompt that sparked the development of this tool was:
+
+> Let's create a beautiful terminal user interface (TUI) for working with git worktrees. The TUI should provide options for:
+> - Listing existing worktrees
+>   - Order worktrees by creation date (newest first) and show age in days
+>   - Use fuzzy search for listing worktrees
+> - Removing existing worktrees
+>   - Use fuzzy search for removing multiple worktrees
+>   - Let's also display the age of the worktree in days.
+> - Adding worktrees from remote branches
+>   - Use fuzzy search for adding a single worktree
+>   - Let's also display the age of the worktree in days.
+>
+> We'll be using uv as our package manager and pyenv as our Python version manager. 
+> We'll use InquirerPy for the interface and pygit2 for Git operations.
+> Our git repo path will be declared in the .env file. 
+> Please ask me any questions you have to help refine this prompt.
+
+The resulting architecture follows a modular design pattern as described in the Architecture section below.
+
 ## Architecture
 
 The application follows a modular architecture:
