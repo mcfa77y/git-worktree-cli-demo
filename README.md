@@ -130,18 +130,21 @@ Windsurf can be installed on all platforms using the [Windsurf](https://windsurf
 
 ## Installation
 
-### Automated Installation
+### Quick Installation (Recommended)
 
 We provide installation scripts for all major platforms in the `installation-scripts` folder:
-
-#### macOS
 
 ```bash
 # Clone the repository
 git clone https://github.com/mcfa77y/git-worktree-cli-demo
 cd git-worktree-cli-demo
+```
 
-# Run the installation script
+Then run the appropriate script for your platform:
+
+#### macOS
+
+```bash
 chmod +x installation-scripts/install_macos.sh
 ./installation-scripts/install_macos.sh
 ```
@@ -149,11 +152,6 @@ chmod +x installation-scripts/install_macos.sh
 #### Linux (Ubuntu/Debian)
 
 ```bash
-# Clone the repository
-git clone https://github.com/mcfa77y/git-worktree-cli-demo
-cd git-worktree-cli-demo
-
-# Run the installation script
 chmod +x installation-scripts/install_linux.sh
 ./installation-scripts/install_linux.sh
 ```
@@ -161,68 +159,49 @@ chmod +x installation-scripts/install_linux.sh
 #### Windows
 
 ```powershell
-# Clone the repository
-git clone https://github.com/mcfa77y/git-worktree-cli-demo
-cd git-worktree-cli-demo
-
-# Run the installation script (as Administrator)
 PowerShell -ExecutionPolicy Bypass -File .\installation-scripts\install_windows.ps1
 ```
 
 ### Manual Installation
 
-#### macOS
+If you prefer to install dependencies manually, follow these steps:
+
+#### Prerequisites
+
+- Make sure you have [pyenv](#installing-pyenv) installed for your platform
+- Make sure you have [uv](#installing-uv) installed for your platform
+
+#### Installation Steps
+
+1. Clone the repository
 
 ```bash
-# Clone the repository
 git clone https://github.com/mcfa77y/git-worktree-cli-demo
 cd git-worktree-cli-demo
+```
 
-# Install Python version (if using pyenv)
+2. Install Python and dependencies
+
+##### macOS and Linux
+
+```bash
+# Install Python version with pyenv
 pyenv install 3.13.0
 pyenv local 3.13.0
 
 # Install dependencies using uv
 uv sync
-
-# Or if you prefer pip
-# pip install -e .
 ```
 
-#### Linux (Ubuntu)
-
-```bash
-# Clone the repository
-git clone https://github.com/mcfa77y/git-worktree-cli-demo
-cd git-worktree-cli-demo
-
-# Install Python version (if using pyenv)
-pyenv install 3.13.0
-pyenv local 3.13.0
-
-# Install dependencies using uv
-uv sync
-
-# Or if you prefer pip
-# pip install -e .
-```
-
-#### Windows
+##### Windows
 
 ```powershell
-# Clone the repository
-git clone https://github.com/mcfa77y/git-worktree-cli-demo
-cd git-worktree-cli-demo
-
-# Install Python version (if using pyenv-win)
+# Install Python version with pyenv-win
 pyenv install 3.13.0
 pyenv local 3.13.0
 
 # Install dependencies using uv
 uv sync
-
-# Or if you prefer pip
-# pip install -e .
 ```
 
 ## Usage
