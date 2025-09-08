@@ -1,0 +1,12 @@
+[project]
+name = "git-worktree-cli"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pygit2>=1.18.2",
+    "rich>=14.1.0",
+    "InquirerPy>=0.3.4",
+    "colorlog>=6.9.0",
+]
